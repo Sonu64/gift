@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <title>My Safe Harbour</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas class="stars" id="stars" aria-hidden="true"></canvas>
+
+  <main class="scene">
+    <div class="moon-glow" aria-hidden="true"></div>
+
+    <section class="unlock" id="unlock" aria-labelledby="unlock-title">
+      <div class="eyebrow"><span></span> A private shore <span></span></div>
+      <h1 id="unlock-title">My Safe<br><em>Harbour</em></h1>
+
+      <form class="unlock-form" id="unlock-form" novalidate>
+        <label for="nickname">Enter the name that calls you home</label>
+        <div class="password-wrap">
+          <input
+            id="nickname"
+            name="nickname"
+            type="password"
+            autocomplete="off"
+            autocapitalize="none"
+            spellcheck="false"
+            aria-describedby="form-message"
+            required
+          >
+          <button class="visibility" id="visibility" type="button" aria-label="Show nickname" title="Show nickname">
+            <svg class="eye-open" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="12" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </button>
+        </div>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        <button class="unlock-button" type="submit">
+          <span>Unlock the shore</span>
+          <span class="button-arrow" aria-hidden="true">→</span>
+        </button>
+      </form>
+    </section>
+
+    <section class="welcome" id="welcome" aria-live="polite" aria-hidden="true">
+      <p>Welcome home,</p>
+      <h2 id="welcome-name">Pookly</h2>
+      <p class="new-year-line"><span>Happy</span> <strong>New Year</strong></p>
+
+      <div class="welcome-actions" aria-label="Explore the harbour">
+        <button class="harbour-action" type="button" data-view="together">
+          <span>Us together</span>
+          <span class="action-arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="harbour-action harbour-action-light" type="button" data-view="hopes">
+          <span>New year hopes?</span>
+          <span class="action-arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <div class="welcome-panel" id="welcome-panel" aria-live="polite">
+        <p id="welcome-panel-text"></p>
+      </div>
+    </section>
+
+    <section class="hopes-view" id="hopes-view" aria-hidden="true" aria-labelledby="hopes-title">
+      <header class="hopes-header">
+        <button class="hopes-close" id="hopes-close" type="button" aria-label="Return to the harbor">
+          <span aria-hidden="true">←</span>
+          <span>Harbour</span>
+        </button>
+        <p>For the year ahead</p>
+      </header>
+
+      <main class="hopes-scroll">
+        <div class="letter-stage">
+          <p class="letter-kicker">A little letter</p>
+          <h2 id="hopes-title">New year <em>hopes</em></h2>
+
+          <article class="letter-envelope" id="letter-envelope">
+            <div class="envelope-flap" aria-hidden="true"></div>
+
+            <button class="letter-read" id="letter-read" type="button" aria-controls="letter-envelope" aria-expanded="false">
+              <span>Open</span>
+              <span aria-hidden="true">↓</span>
+            </button>
+
+            <div class="letter-paper">
+              <p class="letter-date">For you, at the start of something new</p>
+
+              <!-- EDIT YOUR LETTER HERE: replace the sample paragraphs below. -->
+              <p class="letter-greeting">My favourite person,</p>
+
+              <p>2027-এ আমি কোনো unrealistic promise করব না, কারণ আমরা দুজনেই জানি life-এ সবকিছু always guaranteed থাকে না। তবু এই সব medical uncertainty-র মধ্যেও তুমি যে আমার হাতটা ধরে পাশে থাকার choice-টা নিয়েছো—for that, I am more grateful than I can ever put into words. এই নতুন বছরে আমার hopes খুব simple আর real: তোমার পড়াশোনা আর career-এর journey-টা যেন দারুণভাবে এগিয়ে যায়, আর আমিও যেন আবার college-এ ফিরে আমার কাজ আর স্বপ্নগুলো নিয়ে পুরোদমে focus করতে পারি। আর আমাদের জন্য? I just hope this year brings less stress and more of us—simple dates, endless আড্ডা, অনেক হাসি, আর একসাথে grow করার আরও অনেক সময়। Whatever 2027 brings, আমরা একসাথেই সামলাব, one day at a time. Thank you for being my constant.
+              </p>
+
+              <p>My hope is that this year brings you calm mornings, clear answers, and the confidence to reach for everything you are working toward. May every exam you study for become a step closer to the independence and life you deserve.</p>
+
+              <p>Whatever comes next, I hope you always know that you do not have to carry it alone. I am in your corner - cheering for you, trusting you, and choosing to keep building brighter days together.</p>
+
+              <p class="letter-signoff">With all my love,</p>
+              <p class="letter-signature">Always yours</p>
+
+              <div class="letter-divider" aria-hidden="true"><span></span></div>
+            </div>
+          </article>
+        </div>
+      </main>
+    </section>
+
+    <section class="story-view" id="together-view" aria-hidden="true" aria-labelledby="together-title">
+      <header class="story-header">
+        <button class="story-close" id="story-close" type="button" aria-label="Return to the harbor">
+          <span aria-hidden="true">←</span>
+          <span>Harbour</span>
+        </button>
+        <p>Little moments, kept close</p>
+      </header>
+
+      <main class="story-scroll">
+        <div class="story-intro">
+          <p class="story-kicker">A collection of you</p>
+          <h2 id="together-title">Us, <em>together</em></h2>
+          <p class="story-deck">Your light, your laughter, our little moments - seven reasons to keep believing.</p>
+          <div class="story-line" aria-hidden="true"><span></span></div>
+        </div>
+
+        <div class="memory-timeline">
+          <article class="memory memory-photo" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <figure>
+              <div class="photo-frame"><img src="assets/images/1.jpeg" alt="A favourite moment of her"><div class="photo-fallback"><span>01</span><small>the light she carries</small></div></div>
+              <figcaption>One smile, and the whole world feels less heavy.</figcaption>
+            </figure>
+          </article>
+
+          <blockquote class="memory memory-quote" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <p>“We have never had to face every hard day alone, and we will not start now.”</p>
+          </blockquote>
+
+          <article class="memory memory-photo memory-photo-offset" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <figure>
+              <div class="photo-frame"><img src="assets/images/2.jpeg" alt="Her in a happy moment"><div class="photo-fallback"><span>02</span><small>joy looks like this</small></div></div>
+              <figcaption>This is what hope looks like when it laughs.</figcaption>
+            </figure>
+          </article>
+
+          <article class="memory memory-photo" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <figure>
+              <div class="photo-frame"><img src="assets/images/3.jpeg" alt="A portrait of her"><div class="photo-fallback"><span>03</span><small>quiet strength</small></div></div>
+              <figcaption>Graceful, strong, and becoming more herself every day.</figcaption>
+            </figure>
+          </article>
+
+          <blockquote class="memory memory-quote memory-quote-wide" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <p>“The difficult days have not taken your light. They have shown how brightly it can stay.”</p>
+          </blockquote>
+
+          <article class="memory memory-photo memory-photo-offset" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <figure>
+              <div class="photo-frame"><img src="assets/images/4.jpeg" alt="Our very first selfie together"><div class="photo-fallback"><span>04</span><small>our very first selfie</small></div></div>
+              <figcaption>Our very first selfie, the beginning of a thousand little moments.</figcaption>
+            </figure>
+          </article>
+
+          <article class="memory memory-photo" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <figure>
+              <div class="photo-frame"><img src="assets/images/5.jpeg" alt="A candid memory of her"><div class="photo-fallback"><span>05</span><small>all her becoming</small></div></div>
+              <figcaption>Every dream is closer because she keeps going.</figcaption>
+            </figure>
+          </article>
+
+          <blockquote class="memory memory-quote" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <p>“You do not have to rush. What is meant for you is learning to find you, too.”</p>
+          </blockquote>
+
+          <article class="memory memory-photo memory-photo-offset" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <figure>
+              <div class="photo-frame"><img src="assets/images/6.jpeg" alt="Her most joyful self"><div class="photo-fallback"><span>06</span><small>this joy stays</small></div></div>
+              <figcaption>The kind of joy worth protecting.</figcaption>
+            </figure>
+          </article>
+
+          <blockquote class="memory memory-quote memory-quote-wide" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <p>“Every small step you take matters. I will be there for the brave ones and the uncertain ones.”</p>
+          </blockquote>
+
+          <article class="memory memory-photo" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <figure>
+              <div class="photo-frame"><img src="assets/images/7.jpeg" alt="Her extremely funny face"><div class="photo-fallback"><span>07</span><small>the funny face legend</small></div></div>
+              <figcaption>The legendary funny face that never fails to make me smile.</figcaption>
+            </figure>
+          </article>
+
+          <blockquote class="memory memory-quote" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <p>“Whatever the next year brings, we will meet it with hope, honesty, and each other.”</p>
+          </blockquote>
+
+          <blockquote class="memory memory-quote memory-quote-end" data-reveal>
+            <div class="memory-marker" aria-hidden="true"><span></span></div>
+            <p>“No matter how far the horizon feels, choosing to stand beside you will always feel like home.”</p>
+          </blockquote>
+        </div>
+
+        <footer class="story-footer" data-reveal>
+          <div class="story-seal" aria-hidden="true">&</div>
+          <p>Still us. Still becoming.</p>
+        </footer>
+      </main>
+    </section>
+
+    <div class="horizon" aria-hidden="true">
+      <div class="sea-glow"></div>
+      <div class="sea">
+        <div class="wave wave-a"></div>
+        <div class="wave wave-b"></div>
+        <div class="wave wave-c"></div>
+        <div class="boat boat-main">
+          <div class="boat-fold fold-left"></div>
+          <div class="boat-fold fold-right"></div>
+          <div class="boat-fold fold-center"></div>
+        </div>
+        <div class="boat boat-small">
+          <div class="boat-fold fold-left"></div>
+          <div class="boat-fold fold-right"></div>
+          <div class="boat-fold fold-center"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
